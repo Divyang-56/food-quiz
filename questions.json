@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "section": "A - Juices & Beverages",
+    "question": "In the preparation of a clarified fruit juice concentrate, the enzyme that is most critical for reducing viscosity and preventing post-concentration haze is:",
+    "options": ["Amylase", "Pectinase", "Protease", "Lipase"],
+    "answer": "Pectinase",
+    "explanation": "Pectinases hydrolyse soluble pectin, reducing viscosity and preventing haze in clarified juices."
+  },
+  {
+    "id": 2,
+    "section": "A - Juices & Beverages",
+    "question": "A fruit juice beverage has a pH of 3.2. Which preservation strategy is least suitable without additional acidification?",
+    "options": ["Hot-fill pasteurisation at 95 °C", "Aseptic processing", "Low-temperature long-time pasteurisation at 65 °C", "Addition of benzoic acid"],
+    "answer": "Low-temperature long-time pasteurisation at 65 °C",
+    "explanation": "At pH 3.2, LTLT at 65 °C is insufficient for commercial sterility; acid-adapted spoilage yeasts and moulds survive."
+  },
+  {
+    "id": 3,
+    "section": "A - Juices & Beverages",
+    "question": "Assertion (A): Carbonated fruit juice beverages require a higher carbonation level than plain carbonated water to achieve the same sensory 'bite'. Reason (R): Fruit juices contain dissolved solids and pulp that reduce CO2 solubility and mask the trigeminal sensation.",
+    "options": ["Both A and R are true, R explains A", "Both A and R are true, R does not explain A", "A is true, R is false", "A is false, R is true"],
+    "answer": "Both A and R are true, R explains A",
+    "explanation": "Juice components lower CO2 solubility (Henry's law) and physically mask the tingling sensation, so higher carbonation is needed."
+  },
+  {
+    "id": 4,
+    "section": "A - Juices & Beverages",
+    "question": "Match the following fermented beverages with their fermenting microorganism: (a) Sauerkraut juice (b) Wine (c) Kombucha (d) Kanji",
+    "options": ["(a)-Leuconostoc, (b)-S. cerevisiae, (c)-Acetic acid bacteria+yeast, (d)-Lactobacillus", "(a)-S. cerevisiae, (b)-Leuconostoc, (c)-Lactobacillus, (d)-Acetic acid bacteria", "(a)-Lactobacillus, (b)-Acetic acid bacteria, (c)-Leuconostoc, (d)-S. cerevisiae", "(a)-Acetic acid bacteria, (b)-Lactobacillus, (c)-S. cerevisiae, (d)-Leuconostoc"],
+    "answer": "(a)-Leuconostoc, (b)-S. cerevisiae, (c)-Acetic acid bacteria+yeast, (d)-Lactobacillus",
+    "explanation": "Leuconostoc initiates sauerkraut; S. cerevisiae conducts alcoholic fermentation; kombucha uses a symbiotic culture; kanji relies on LAB."
+  },
+  {
+    "id": 5,
+    "section": "A - Juices & Beverages",
+    "question": "In probiotic fruit-juice fermentation, the major technological challenge is:",
+    "options": ["Low pH (often < 3.8) reducing probiotic viability", "High sugar content inhibiting starter growth", "Absence of nitrogen sources", "Excessive browning during fermentation"],
+    "answer": "Low pH (often < 3.8) reducing probiotic viability",
+    "explanation": "Many fruit juices have pH < 3.8, below tolerance of most probiotic LAB unless acid-adapted strains are used."
+  },
+  {
+    "id": 6,
+    "section": "A - Juices & Beverages",
+    "question": "Which health drink ingredient is added primarily as a prebiotic rather than a sweetener?",
+    "options": ["High-fructose corn syrup", "Inulin", "Sucralose", "Citric acid"],
+    "answer": "Inulin",
+    "explanation": "Inulin is a non-digestible fructan that selectively stimulates beneficial gut bacteria."
+  },
+  {
+    "id": 7,
+    "section": "A - Juices & Beverages",
+    "question": "The Brix-acid ratio in a fruit juice beverage is adjusted mainly to control:",
+    "options": ["Colour stability", "Microbial load", "Sensory balance of sweetness and tartness", "Vitamin retention"],
+    "answer": "Sensory balance of sweetness and tartness",
+    "explanation": "The ratio is a primary sensory quality index; it does not directly control microbiology or colour."
+  },
+  {
+    "id": 8,
+    "section": "A - Juices & Beverages",
+    "question": "Cold-fill (ambient fill without thermal inactivation) of a fruit juice beverage is safe only if:",
+    "options": ["The product pH is > 4.6", "The product is carbonated to > 3 volumes CO2", "The product receives a preservative hurdle and/or is hot-filled", "The product is frozen immediately"],
+    "answer": "The product receives a preservative hurdle and/or is hot-filled",
+    "explanation": "Without thermal kill-step, ambient shelf-stable storage requires preservatives or another validated hurdle."
+  },
+  {
+    "id": 9,
+    "section": "A - Juices & Beverages",
+    "question": "In aerated beverage manufacture, the pre-mix method differs from the post-mix method primarily in that:",
+    "options": ["CO2 is added before or after syrup dilution", "Pasteurisation is omitted", "Fruit pulp is never used", "Sugar is replaced by artificial sweeteners"],
+    "answer": "CO2 is added before or after syrup dilution",
+    "explanation": "Pre-mix carbonates finished syrup before dilution; post-mix carbonates water and then blends with syrup."
+  },
+  {
+    "id": 10,
+    "section": "A - Juices & Beverages",
+    "question": "Why is pectin methylesterase (PME) inactivation critical in cloudy citrus juice but not in clarified apple juice?",
+    "options": ["PME demethylates pectin causing calcium-pectate cloud loss in citrus; clarified apple juice has pectin removed/degraded already", "PME increases viscosity only in citrus", "PME produces off-flavours only in citrus", "PME causes browning only in citrus"],
+    "answer": "PME demethylates pectin causing calcium-pectate cloud loss in citrus; clarified apple juice has pectin removed/degraded already",
+    "explanation": "PME demethylates pectin, leading to cloud loss in citrus. Clarified apple juice has had pectin removed by fining/pectinase."
+  },
+  {
+    "id": 11,
+    "section": "A - Juices & Beverages",
+    "question": "Assertion (A): Fermented vegetable juices generally have longer microbiological shelf-life than non-fermented juices at the same pH. Reason (R): Fermentation produces bacteriocins and lowers pH, creating a multiple-hurdle environment.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Bacteriocins (e.g., nisin) plus organic acids provide additional inhibition beyond pH alone."
+  },
+  {
+    "id": 12,
+    "section": "A - Juices & Beverages",
+    "question": "The maximum alkalinity of water used for fruit-juice beverage preparation is usually specified to avoid:",
+    "options": ["Colour bleaching", "Neutralisation of fruit acids and off-flavour", "Pectin gelation", "Vitamin C oxidation"],
+    "answer": "Neutralisation of fruit acids and off-flavour",
+    "explanation": "High alkalinity neutralises added acids and alters intended tartness; beverage water alkalinity typically ≤ 50 ppm as CaCO3."
+  },
+  {
+    "id": 13,
+    "section": "A - Juices & Beverages",
+    "question": "Which enzyme is used to debran (remove bran layers) in production of oat-based health drinks?",
+    "options": ["α-Amylase", "Cellulase", "Hemicellulase", "Phytase"],
+    "answer": "Hemicellulase",
+    "explanation": "Hemicellulases hydrolyse bran-layer hemicellulose, facilitating removal without excessive starch damage."
+  },
+  {
+    "id": 14,
+    "section": "A - Juices & Beverages",
+    "question": "What is the purpose of de-aeration in fruit juice beverage processing?",
+    "options": ["Removes dissolved oxygen, reducing ascorbic acid degradation, browning, flavour oxidation, and prevents foaming", "Removes CO2 to enhance carbonation", "Removes volatile flavour compounds for concentration", "Removes pulp for clarification"],
+    "answer": "Removes dissolved oxygen, reducing ascorbic acid degradation, browning, flavour oxidation, and prevents foaming",
+    "explanation": "De-aeration removes dissolved O2, reducing ascorbic acid degradation, browning, flavour oxidation and foaming during filling."
+  },
+  {
+    "id": 15,
+    "section": "A - Juices & Beverages",
+    "question": "In a probiotic fermented fruit juice, viability of Lactobacillus acidophilus during refrigerated storage is most enhanced by:",
+    "options": ["Adding free glucose", "Microencapsulation in alginate-chitosan beads", "Increasing titratable acidity", "Adding potassium sorbate"],
+    "answer": "Microencapsulation in alginate-chitosan beads",
+    "explanation": "Microencapsulation protects cells from low pH and bile salts; sorbate may inhibit the probiotic."
+  },
+  {
+    "id": 16,
+    "section": "A - Juices & Beverages",
+    "question": "Match the carbonated beverage defect with its cause: (a) Flocculation (b) Gushing (c) Flat taste (d) 'Cooked' flavour",
+    "options": ["(a)-Pectin-protein interaction, (b)-Excess CO2, (c)-Loss of CO2, (d)-Over-pasteurisation", "(a)-Excess CO2, (b)-Pectin-protein, (c)-Over-pasteurisation, (d)-Loss of CO2", "(a)-Loss of CO2, (b)-Over-pasteurisation, (c)-Pectin-protein, (d)-Excess CO2", "(a)-Over-pasteurisation, (b)-Loss of CO2, (c)-Excess CO2, (d)-Pectin-protein"],
+    "answer": "(a)-Pectin-protein interaction, (b)-Excess CO2, (c)-Loss of CO2, (d)-Over-pasteurisation",
+    "explanation": "Flocculation from pectin-protein interaction; gushing from excess CO2; flat taste from CO2 loss; cooked flavour from over-pasteurisation."
+  },
+  {
+    "id": 17,
+    "section": "A - Juices & Beverages",
+    "question": "The Brix of a fruit nectar is typically adjusted to:",
+    "options": ["5-8 °Brix", "10-15 °Brix", "20-25 °Brix", "30-40 °Brix"],
+    "answer": "10-15 °Brix",
+    "explanation": "Nectars generally fall in 10-15 °Brix range depending on fruit and regulatory standard."
+  },
+  {
+    "id": 18,
+    "section": "A - Juices & Beverages",
+    "question": "Assertion (A): Ohmic heating is preferred over conventional pasteurisation for particulate-containing fruit beverages. Reason (R): Ohmic heating heats liquid and particles at the same rate, avoiding over-processing of liquid.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Ohmic heating generates heat volumetrically within both phases, reducing lag between liquid and particle temperatures."
+  },
+  {
+    "id": 19,
+    "section": "A - Juices & Beverages",
+    "question": "Two key reasons why glass remains a preferred packaging material for premium fruit-juice health drinks are:",
+    "options": ["Excellent chemical inertness and flavour barrier; high consumer perception of quality and recyclability", "Lightweight and low cost", "High thermal conductivity and transparency", "Flexible and easy to mould"],
+    "answer": "Excellent chemical inertness and flavour barrier; high consumer perception of quality and recyclability",
+    "explanation": "Glass offers excellent chemical inertness and flavour barrier, plus high consumer perception of quality and recyclability."
+  },
+  {
+    "id": 20,
+    "section": "A - Juices & Beverages",
+    "question": "Fermentation of cabbage to sauerkraut proceeds through a succession of:",
+    "options": ["Yeasts → moulds → lactic acid bacteria", "Leuconostoc → Lactobacillus → Pediococcus", "Bacillus → Clostridium → Lactobacillus", "Acetic acid bacteria → lactic acid bacteria → yeasts"],
+    "answer": "Leuconostoc → Lactobacillus → Pediococcus",
+    "explanation": "Classic sauerkraut succession: heterofermentative Leuconostoc → homofermentative Lactobacillus → Pediococcus."
+  },
+  {
+    "id": 21,
+    "section": "A - Juices & Beverages",
+    "question": "Which health drink claim is permitted under FSSAI without drug-like substantiation?",
+    "options": ["'Cures hypertension'", "'Rich in dietary fibre'", "'Prevents cancer'", "'Boosts immunity'"],
+    "answer": "'Rich in dietary fibre'",
+    "explanation": "Nutrient-content claims (e.g., 'rich in fibre') are permitted if product meets threshold; disease-risk-reduction claims require approval."
+  },
+  {
+    "id": 22,
+    "section": "A - Juices & Beverages",
+    "question": "Role of ascorbic acid in fruit-juice beverages beyond its nutritional value:",
+    "options": ["Antioxidant protecting colour and flavour; oxygen scavenger in packaging headspace", "Preservative by lowering pH", "Artificial sweetener", "Thickening agent"],
+    "answer": "Antioxidant protecting colour and flavour; oxygen scavenger in packaging headspace",
+    "explanation": "Ascorbic acid acts as antioxidant protecting colour/flavour and as oxygen scavenger in packaging headspace."
+  },
+  {
+    "id": 23,
+    "section": "B - Tomato Products",
+    "question": "As per FSSAI, the minimum Total Soluble Solids (TSS) for tomato ketchup is:",
+    "options": ["15 %", "20 %", "25 %", "30 %"],
+    "answer": "25 %",
+    "explanation": "FSSAI specifies a minimum of 25 % TSS for tomato ketchup."
+  },
+  {
+    "id": 24,
+    "section": "B - Tomato Products",
+    "question": "Match tomato product with characteristic end-point TSS: (a) Tomato soup (b) Tomato paste (c) Tomato ketchup (d) Tomato sauce",
+    "options": ["(a)-Min 7%, (b)-28-30%, (c)-Min 25%, (d)-Min 15%", "(a)-28-30%, (b)-Min 25%, (c)-Min 15%, (d)-Min 7%", "(a)-Min 25%, (b)-Min 15%, (c)-Min 7%, (d)-28-30%", "(a)-Min 15%, (b)-Min 7%, (c)-28-30%, (d)-Min 25%"],
+    "answer": "(a)-Min 7%, (b)-28-30%, (c)-Min 25%, (d)-Min 15%",
+    "explanation": "Soup min 7%; paste 28-30%; ketchup min 25%; sauce min 15%."
+  },
+  {
+    "id": 25,
+    "section": "B - Tomato Products",
+    "question": "Hot-break processing of tomatoes involves heating crushed tomatoes to approximately:",
+    "options": ["60 °C", "75 °C", "90 °C", "100 °C"],
+    "answer": "90 °C",
+    "explanation": "Hot-break heats to ~90 °C immediately to inactivate PME and PG, preserving viscosity."
+  },
+  {
+    "id": 26,
+    "section": "B - Tomato Products",
+    "question": "Assertion (A): Cold-break tomato paste has lower viscosity than hot-break paste at the same TSS. Reason (R): Cold-break retains active pectinases that degrade pectin, reducing serum viscosity.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Active pectinases in cold-break hydrolyse pectin, reducing viscosity; hot-break inactivates them."
+  },
+  {
+    "id": 27,
+    "section": "B - Tomato Products",
+    "question": "Why is tomato paste often by-passed around the evaporator and blended back in ketchup production?",
+    "options": ["Avoids over-concentration and thermal abuse, allowing precise TSS adjustment and better colour/flavour retention", "Reduces production cost", "Increases viscosity", "Reduces acidity"],
+    "answer": "Avoids over-concentration and thermal abuse, allowing precise TSS adjustment and better colour/flavour retention",
+    "explanation": "By-passing a portion of paste avoids over-concentration and thermal abuse, allowing precise TSS adjustment while meeting final ketchup standard."
+  },
+  {
+    "id": 28,
+    "section": "B - Tomato Products",
+    "question": "The most suitable evaporator for concentrating tomato puree without excessive heat damage is:",
+    "options": ["Jacketed open kettle", "Climbing-film evaporator", "Forced-circulation evaporator", "Scraped-surface evaporator"],
+    "answer": "Scraped-surface evaporator",
+    "explanation": "Scraped-surface evaporators handle viscous, heat-sensitive purees with minimal fouling and thermal degradation."
+  },
+  {
+    "id": 29,
+    "section": "B - Tomato Products",
+    "question": "In tomato soup preparation, sterilisation is typically carried out at:",
+    "options": ["80 °C for 40 min", "115 °C for 40 min", "150 °C for 40 min", "180 °C for 40 min"],
+    "answer": "115 °C for 40 min",
+    "explanation": "Tomato soup, a low-acid product with added ingredients, requires sterilisation at ~115 °C for 40 min for commercial sterility."
+  },
+  {
+    "id": 30,
+    "section": "B - Tomato Products",
+    "question": "The red colour of tomato products is primarily due to:",
+    "options": ["Anthocyanins", "Lycopene", "β-Carotene", "Chlorophyll"],
+    "answer": "Lycopene",
+    "explanation": "Lycopene is the dominant carotenoid in ripe tomato."
+  },
+  {
+    "id": 31,
+    "section": "B - Tomato Products",
+    "question": "Match tomato defect with its cause: (a) Black neck (b) Sunscald (c) Puffiness (d) Zippering",
+    "options": ["(a)-Alternaria, (b)-Solar radiation, (c)-Incomplete pollination, (d)-Anther-stigma adherence", "(a)-Solar radiation, (b)-Alternaria, (c)-Anther-stigma, (d)-Incomplete pollination", "(a)-Incomplete pollination, (b)-Anther-stigma, (c)-Alternaria, (d)-Solar radiation", "(a)-Anther-stigma, (b)-Incomplete pollination, (c)-Solar radiation, (d)-Alternaria"],
+    "answer": "(a)-Alternaria, (b)-Solar radiation, (c)-Incomplete pollination, (d)-Anther-stigma adherence",
+    "explanation": "Black neck from Alternaria; sunscald from solar radiation; puffiness from incomplete pollination; zippering from anther-stigma adherence."
+  },
+  {
+    "id": 32,
+    "section": "B - Tomato Products",
+    "question": "Purpose of finishing in tomato paste production:",
+    "options": ["Removes skins, seeds, and coarse fibre, producing smooth pulp with controlled particle size prior to evaporation", "Removes water through evaporation", "Adds colour and flavour", "Sterilises the product"],
+    "answer": "Removes skins, seeds, and coarse fibre, producing smooth pulp with controlled particle size prior to evaporation",
+    "explanation": "Finishing (pulping/finishing) removes skins, seeds, and coarse fibre, producing smooth pulp with controlled particle size prior to evaporation."
+  },
+  {
+    "id": 33,
+    "section": "B - Tomato Products",
+    "question": "Which enzyme is used to check the efficiency of blanching in vegetables?",
+    "options": ["Catalase", "Peroxidase", "Polyphenol oxidase", "Pectinase"],
+    "answer": "Peroxidase",
+    "explanation": "Peroxidase is heat-stable and serves as indicator enzyme; its inactivation confirms adequate blanching."
+  },
+  {
+    "id": 34,
+    "section": "B - Tomato Products",
+    "question": "Brix of tomato paste is NOT typically adjusted by:",
+    "options": ["Evaporation time", "Blending with water", "Blending with higher-Brix paste", "Adding sugar"],
+    "answer": "Adding sugar",
+    "explanation": "Tomato paste Brix is achieved by evaporation or blending; added sugar would be a non-standard ingredient."
+  },
+  {
+    "id": 35,
+    "section": "B - Tomato Products",
+    "question": "Assertion (A): Ketchup generally has higher TSS than tomato sauce. Reason (R): Ketchup contains more added sugar and is concentrated to a greater extent than sauce.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Ketchup's higher sugar addition and greater concentration raise its TSS relative to sauce."
+  },
+  {
+    "id": 36,
+    "section": "B - Tomato Products",
+    "question": "Why is salt added late in tomato sauce/ketchup manufacture?",
+    "options": ["Early salt addition promotes syneresis and colour degradation; late addition minimises these and allows better viscosity control", "Salt is expensive so added at end", "Late salt enhances lycopene", "Salt coagulates pectin only when cold"],
+    "answer": "Early salt addition promotes syneresis and colour degradation; late addition minimises these and allows better viscosity control",
+    "explanation": "Early salt addition can promote syneresis and colour degradation; late addition minimises these effects and allows better viscosity control."
+  },
+  {
+    "id": 37,
+    "section": "B - Tomato Products",
+    "question": "In tomato juice production, homogenisation is primarily used to:",
+    "options": ["Sterilise the juice", "Prevent serum separation and improve mouthfeel", "Increase lycopene extraction", "Reduce acidity"],
+    "answer": "Prevent serum separation and improve mouthfeel",
+    "explanation": "Homogenisation reduces particle size, retarding settling and improving uniformity."
+  },
+  {
+    "id": 38,
+    "section": "B - Tomato Products",
+    "question": "Match tomato product with its typical processing sequence: (a) Paste (b) Ketchup (c) Juice (d) Soup",
+    "options": ["(a)-Pulping→finishing→evaporation→sterilisation, (b)-Pulping→finishing→blending→evaporation→filling, (c)-Extraction→finishing→homogenisation→pasteurisation, (d)-Pulping→blending→sterilisation", "(a)-Extraction→finishing→homogenisation→pasteurisation, (b)-Pulping→blending→sterilisation, (c)-Pulping→finishing→evaporation→sterilisation, (d)-Pulping→finishing→blending→evaporation→filling", "(a)-Pulping→blending→sterilisation, (b)-Pulping→finishing→evaporation→sterilisation, (c)-Pulping→finishing→blending→evaporation→filling, (d)-Extraction→finishing→homogenisation→pasteurisation", "(a)-Pulping→finishing→blending→evaporation→filling, (b)-Extraction→finishing→homogenisation→pasteurisation, (c)-Pulping→blending→sterilisation, (d)-Pulping→finishing→evaporation→sterilisation"],
+    "answer": "(a)-Pulping→finishing→evaporation→sterilisation, (b)-Pulping→finishing→blending→evaporation→filling, (c)-Extraction→finishing→homogenisation→pasteurisation, (d)-Pulping→blending→sterilisation",
+    "explanation": "Paste uses pulping-finishing-evaporation-sterilisation; ketchup adds blending-evaporation-filling; juice uses homogenisation-pasteurisation; soup uses blending-sterilisation."
+  },
+  {
+    "id": 39,
+    "section": "B - Tomato Products",
+    "question": "What is 'breaking' in tomato processing, and why is it important?",
+    "options": ["Rapid heating of crushed tomatoes to inactivate enzymes (PME, PG); critical for viscosity, colour, and serum separation control", "Mechanical crushing of tomatoes only", "Breaking down of seeds", "Breaking of emulsion"],
+    "answer": "Rapid heating of crushed tomatoes to inactivate enzymes (PME, PG); critical for viscosity, colour, and serum separation control",
+    "explanation": "Breaking is rapid heating of crushed tomatoes to inactivate enzymes (PME, PG). It is critical for viscosity, colour, and serum separation control."
+  },
+  {
+    "id": 40,
+    "section": "B - Tomato Products",
+    "question": "Lycopene bioavailability is enhanced by:",
+    "options": ["Consuming raw tomato juice", "Heating tomato products with a lipid phase", "Cold storage", "Adding ascorbic acid"],
+    "answer": "Heating tomato products with a lipid phase",
+    "explanation": "Lycopene is lipophilic; thermal processing disrupts cell walls, and lipids enhance micellarisation."
+  },
+  {
+    "id": 41,
+    "section": "B - Tomato Products",
+    "question": "Assertion (A): Tomato paste is more shelf-stable than tomato puree. Reason (R): Lower water activity in paste reduces microbial growth.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Higher solids in paste lower aw, inhibiting spoilage."
+  },
+  {
+    "id": 42,
+    "section": "B - Tomato Products",
+    "question": "Two quality parameters monitored during tomato ketchup storage:",
+    "options": ["Colour (L*, a*, b* or lycopene retention) and viscosity/consistency (Bostwick)", "pH and acidity only", "Weight and volume", "Protein and fat content"],
+    "answer": "Colour (L*, a*, b* or lycopene retention) and viscosity/consistency (Bostwick)",
+    "explanation": "Key parameters monitored are colour (L*, a*, b* or lycopene retention) and viscosity/consistency (Bostwick)."
+  },
+  {
+    "id": 43,
+    "section": "B - Tomato Products",
+    "question": "In tomato soup manufacture, starch is added mainly as a:",
+    "options": ["Preservative", "Thickening agent", "Colour enhancer", "Acidulant"],
+    "answer": "Thickening agent",
+    "explanation": "Starch provides body and mouthfeel."
+  },
+  {
+    "id": 44,
+    "section": "B - Tomato Products",
+    "question": "Match tomato product with its typical Brix range: (a) Tomato juice (b) Tomato puree (c) Tomato paste (d) Tomato ketchup",
+    "options": ["(a)-5-7, (b)-8-12, (c)-28-30, (d)-25-28", "(a)-28-30, (b)-25-28, (c)-8-12, (d)-5-7", "(a)-8-12, (b)-5-7, (c)-25-28, (d)-28-30", "(a)-25-28, (b)-28-30, (c)-5-7, (d)-8-12"],
+    "answer": "(a)-5-7, (b)-8-12, (c)-28-30, (d)-25-28",
+    "explanation": "Juice 5-7 °Brix; puree 8-12; paste 28-30; ketchup 25-28."
+  },
+  {
+    "id": 45,
+    "section": "B - Tomato Products",
+    "question": "Role of citric acid in tomato ketchup:",
+    "options": ["Adjusts pH (≤4.0) for microbial stability, enhances tartness, aids pectin gelation and colour retention", "Acts as preservative only", "Acts as sweetener", "Thickening agent"],
+    "answer": "Adjusts pH (≤4.0) for microbial stability, enhances tartness, aids pectin gelation and colour retention",
+    "explanation": "Citric acid adjusts pH (typically ≤ 4.0) for microbial stability, enhances tartness, and aids pectin gelation and colour retention."
+  },
+  {
+    "id": 46,
+    "section": "C - Convenience Foods",
+    "question": "Osmotic dehydration of fruits is typically a two-stage process consisting of:",
+    "options": ["Osmotic removal of water followed by air-drying", "Freezing followed by thawing", "Boiling followed by canning", "Irradiation followed by packaging"],
+    "answer": "Osmotic removal of water followed by air-drying",
+    "explanation": "Osmotic dehydration removes a portion of water, followed by a secondary drying step to final moisture."
+  },
+  {
+    "id": 47,
+    "section": "C - Convenience Foods",
+    "question": "The hypertonic solution most commonly used for osmotic dehydration of fruits is:",
+    "options": ["NaOH", "Sucrose", "Lactic acid", "Baking powder"],
+    "answer": "Sucrose",
+    "explanation": "Sucrose (or sucrose-salt mixtures) is the standard osmotic agent for fruits."
+  },
+  {
+    "id": 48,
+    "section": "C - Convenience Foods",
+    "question": "Assertion (A): Intermediate-moisture fruits (IMF) are shelf-stable without refrigeration. Reason (R): Their water activity is reduced to 0.65-0.85, inhibiting most bacteria but allowing some yeasts/moulds.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "IMF relies on aw reduction; the range inhibits most bacteria but not all osmophilic yeasts/moulds, hence need for additional hurdles."
+  },
+  {
+    "id": 49,
+    "section": "C - Convenience Foods",
+    "question": "What is a restructured fruit/vegetable product?",
+    "options": ["Product formed by binding pieces or puree with a gelling agent (e.g., alginate, pectin) into a new shape, e.g., restructured mango bars", "Product made by extrusion only", "Freeze-dried fruit pieces", "Fermented fruit product"],
+    "answer": "Product formed by binding pieces or puree with a gelling agent (e.g., alginate, pectin) into a new shape, e.g., restructured mango bars",
+    "explanation": "A product formed by binding pieces or puree with a gelling agent (e.g., alginate, pectin) into a new shape. Example: restructured mango bars or formed vegetable nuggets."
+  },
+  {
+    "id": 50,
+    "section": "C - Convenience Foods",
+    "question": "Match convenience product with its preservation principle: (a) Fruit bar (b) Vegetable crisp (c) Frozen pulp (d) Canned vegetables",
+    "options": ["(a)-Low aw, (b)-Frying/dehydration, (c)-Low temperature, (d)-Commercial sterility", "(a)-Commercial sterility, (b)-Low temperature, (c)-Frying/dehydration, (d)-Low aw", "(a)-Low temperature, (b)-Low aw, (c)-Commercial sterility, (d)-Frying/dehydration", "(a)-Frying/dehydration, (b)-Commercial sterility, (c)-Low aw, (d)-Low temperature"],
+    "answer": "(a)-Low aw, (b)-Frying/dehydration, (c)-Low temperature, (d)-Commercial sterility",
+    "explanation": "Fruit bar preserved by low aw; crisp by frying/dehydration; frozen pulp by low temperature; canned vegetables by commercial sterility."
+  },
+  {
+    "id": 51,
+    "section": "C - Convenience Foods",
+    "question": "Why is blanching essential before freezing most vegetables?",
+    "options": ["Inactivates peroxidase and lipoxygenase, preventing off-flavour development, colour loss, and nutrient degradation during frozen storage", "Kills all microorganisms", "Reduces moisture content", "Increases vitamin content"],
+    "answer": "Inactivates peroxidase and lipoxygenase, preventing off-flavour development, colour loss, and nutrient degradation during frozen storage",
+    "explanation": "Blanching inactivates peroxidase and lipoxygenase, preventing off-flavour development, colour loss, and nutrient degradation during frozen storage."
+  },
+  {
+    "id": 52,
+    "section": "C - Convenience Foods",
+    "question": "Assertion (A): Minimally processed (fresh-cut) fruits have a shorter shelf-life than intact fruits. Reason (R): Cutting increases respiration rate and exposes tissue to microbial contamination.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Wounding stress raises respiration and provides entry points for spoilage organisms."
+  },
+  {
+    "id": 53,
+    "section": "C - Convenience Foods",
+    "question": "What is ZECC in the context of fruit and vegetable convenience foods?",
+    "options": ["Zero Energy Cool Chamber - evaporative cool-storage structure using sand and water to extend shelf-life without electricity", "Zero Emission Cold Chain", "Zinc Enhanced Citrus Concentrate", "Zone for Environmental Control of Crops"],
+    "answer": "Zero Energy Cool Chamber - evaporative cool-storage structure using sand and water to extend shelf-life without electricity",
+    "explanation": "ZECC is a Zero Energy Cool Chamber - an evaporative cool-storage structure using sand and water to extend shelf-life of fresh produce without electricity."
+  },
+  {
+    "id": 54,
+    "section": "C - Convenience Foods",
+    "question": "Match fruit/vegetable with typical convenience product: (a) Mango (b) Potato (c) Tomato (d) Grapes",
+    "options": ["(a)-Leather/bar, (b)-Chips, (c)-Sun-dried halves, (d)-Raisins", "(a)-Chips, (b)-Leather/bar, (c)-Raisins, (d)-Sun-dried halves", "(a)-Sun-dried halves, (b)-Raisins, (c)-Chips, (d)-Leather/bar", "(a)-Raisins, (b)-Sun-dried halves, (c)-Leather/bar, (d)-Chips"],
+    "answer": "(a)-Leather/bar, (b)-Chips, (c)-Sun-dried halves, (d)-Raisins",
+    "explanation": "Mango→leather/bar; potato→chips; tomato→sun-dried halves; grapes→raisins."
+  },
+  {
+    "id": 55,
+    "section": "C - Convenience Foods",
+    "question": "What is the glass transition temperature (Tg') and why is it relevant to frozen convenience fruit?",
+    "options": ["Maximum-freeze-concentrated glass transition temperature; below Tg' the unfrozen phase becomes glassy, reducing diffusion-controlled reactions (ice recrystallisation, enzymatic browning)", "Temperature at which fruit freezes completely", "Temperature at which fruit thaws", "Temperature at which microorganisms die"],
+    "answer": "Maximum-freeze-concentrated glass transition temperature; below Tg' the unfrozen phase becomes glassy, reducing diffusion-controlled reactions (ice recrystallisation, enzymatic browning)",
+    "explanation": "Tg' is the maximum-freeze-concentrated glass transition temperature. Below Tg', the unfrozen phase becomes glassy, drastically reducing diffusion-controlled reactions."
+  },
+  {
+    "id": 56,
+    "section": "C - Convenience Foods",
+    "question": "Assertion (A): Vacuum-fried vegetable chips have lower oil content than conventionally fried chips. Reason (R): Vacuum reduces the boiling point of oil, allowing lower frying temperatures and less oil absorption.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Lower temperature and reduced surface tension under vacuum decrease oil uptake."
+  },
+  {
+    "id": 57,
+    "section": "C - Convenience Foods",
+    "question": "Two convenience foods made from tomato besides ketchup/paste:",
+    "options": ["Tomato leather (fruit bar) and sun-dried tomato halves (also tomato powder, flakes)", "Tomato juice and puree", "Tomato soup and sauce", "Tomato seeds and peel"],
+    "answer": "Tomato leather (fruit bar) and sun-dried tomato halves (also tomato powder, flakes)",
+    "explanation": "Tomato leather (fruit bar) and sun-dried tomato halves (also tomato powder, tomato flakes)."
+  },
+  {
+    "id": 58,
+    "section": "C - Convenience Foods",
+    "question": "Principle of hurdle technology as applied to a convenience fruit product:",
+    "options": ["Combining sub-lethal preservation hurdles (low aw, low pH, preservative, refrigeration) to achieve stability without a single severe treatment, preserving quality", "Using multiple high-temperature treatments", "Adding multiple preservatives", "Using one single strong preservation method"],
+    "answer": "Combining sub-lethal preservation hurdles (low aw, low pH, preservative, refrigeration) to achieve stability without a single severe treatment, preserving quality",
+    "explanation": "Hurdle technology combines sub-lethal preservation hurdles to achieve stability without a single severe treatment, preserving sensory and nutritional quality."
+  },
+  {
+    "id": 59,
+    "section": "D - By-Product Utilisation",
+    "question": "Pectin is commercially extracted most commonly from:",
+    "options": ["Citrus peel and apple pomace", "Mango kernel", "Potato peel", "Grape seed"],
+    "answer": "Citrus peel and apple pomace",
+    "explanation": "Citrus peel and apple pomace are the primary commercial sources."
+  },
+  {
+    "id": 60,
+    "section": "D - By-Product Utilisation",
+    "question": "Bromelain, a proteolytic enzyme used as a meat tenderiser and in beverage clarification, is obtained from:",
+    "options": ["Papaya latex", "Pineapple stem", "Fig sap", "Ginger rhizome"],
+    "answer": "Pineapple stem",
+    "explanation": "Bromelain is extracted from pineapple stem and fruit."
+  },
+  {
+    "id": 61,
+    "section": "D - By-Product Utilisation",
+    "question": "Assertion (A): Fruit and vegetable by-products are increasingly valued as sources of dietary fibre. Reason (R): Peels, pomace, and seeds contain high levels of cellulose, hemicellulose, and pectin.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "These structural polysaccharides are the main fibre components in by-products."
+  },
+  {
+    "id": 62,
+    "section": "D - By-Product Utilisation",
+    "question": "Match by-product with its valuable component: (a) Citrus peel (b) Tomato pomace (c) Grape seed (d) Pineapple stem",
+    "options": ["(a)-Essential oil (limonene), (b)-Lycopene, (c)-Proanthocyanidins, (d)-Bromelain", "(a)-Lycopene, (b)-Proanthocyanidins, (c)-Bromelain, (d)-Essential oil", "(a)-Proanthocyanidins, (b)-Bromelain, (c)-Essential oil, (d)-Lycopene", "(a)-Bromelain, (b)-Essential oil, (c)-Lycopene, (d)-Proanthocyanidins"],
+    "answer": "(a)-Essential oil (limonene), (b)-Lycopene, (c)-Proanthocyanidins, (d)-Bromelain",
+    "explanation": "Citrus peel→limonene; tomato pomace→lycopene; grape seed→proanthocyanidins; pineapple stem→bromelain."
+  },
+  {
+    "id": 63,
+    "section": "D - By-Product Utilisation",
+    "question": "Mango kernel fat is used as what, and why?",
+    "options": ["Cocoa butter equivalent due to its fatty acid composition (high stearic and oleic acids) giving a similar melting profile", "Cosmetic ingredient only", "Biodiesel feedstock", "Animal feed additive"],
+    "answer": "Cocoa butter equivalent due to its fatty acid composition (high stearic and oleic acids) giving a similar melting profile",
+    "explanation": "Mango kernel fat is used as a cocoa butter equivalent because its fatty acid composition gives a similar melting profile."
+  },
+  {
+    "id": 64,
+    "section": "D - By-Product Utilisation",
+    "question": "Assertion (A): Pectin from citrus peel is often preferred over apple pectin for high-sugar jellies. Reason (R): Citrus pectin generally has a higher degree of esterification and better gelling performance at high soluble solids.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Higher DE and molecular weight give stronger gels under high-sugar, low-pH conditions."
+  },
+  {
+    "id": 65,
+    "section": "D - By-Product Utilisation",
+    "question": "Two ways potato peel can be valorised:",
+    "options": ["Extraction of dietary fibre and phenolics; use as fermentation substrate for biofuel or organic acids", "Composting only", "Animal feed and landfilling", "Burning for energy"],
+    "answer": "Extraction of dietary fibre and phenolics; use as fermentation substrate for biofuel or organic acids",
+    "explanation": "Potato peel can be valorised by extraction of dietary fibre and phenolics, and use as a fermentation substrate for biofuel or organic acids."
+  },
+  {
+    "id": 66,
+    "section": "D - By-Product Utilisation",
+    "question": "Match fruit by-product with its functional food application: (a) Apple pomace (b) Orange peel (c) Tomato skin (d) Grape pomace",
+    "options": ["(a)-Dietary fibre enrichment, (b)-Pectin source, (c)-Natural colourant, (d)-Antioxidant extract", "(a)-Pectin source, (b)-Natural colourant, (c)-Antioxidant extract, (d)-Dietary fibre enrichment", "(a)-Natural colourant, (b)-Antioxidant extract, (c)-Dietary fibre enrichment, (d)-Pectin source", "(a)-Antioxidant extract, (b)-Dietary fibre enrichment, (c)-Pectin source, (d)-Natural colourant"],
+    "answer": "(a)-Dietary fibre enrichment, (b)-Pectin source, (c)-Natural colourant, (d)-Antioxidant extract",
+    "explanation": "Apple pomace→fibre enrichment; orange peel→pectin; tomato skin→natural colourant (lycopene); grape pomace→antioxidant extract."
+  },
+  {
+    "id": 67,
+    "section": "D - By-Product Utilisation",
+    "question": "What is 'pomace' and why is it a significant by-product?",
+    "options": ["Solid residue after juice/oil extraction (skins, seeds, pulp); significant because it is a large fraction of processed fruit mass and rich in fibre, pectin, bioactive compounds", "Liquid waste from processing", "Peeled skin only", "Fermented product"],
+    "answer": "Solid residue after juice/oil extraction (skins, seeds, pulp); significant because it is a large fraction of processed fruit mass and rich in fibre, pectin, bioactive compounds",
+    "explanation": "Pomace is the solid residue after juice/oil extraction, significant because it represents a large fraction of processed fruit mass and is rich in fibre, pectin, and bioactive compounds."
+  },
+  {
+    "id": 68,
+    "section": "D - By-Product Utilisation",
+    "question": "Assertion (A): Seeds from fruit processing are increasingly used for oil extraction. Reason (R): Many fruit seeds contain appreciable quantities of edible oil rich in unsaturated fatty acids and antioxidants.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Seeds such as grape, mango, and apricot contain extractable oils with specialised markets."
+  },
+  {
+    "id": 69,
+    "section": "D - By-Product Utilisation",
+    "question": "How can citrus peel waste be used to produce biodegradable packaging?",
+    "options": ["Pectin and cellulose from peel formulated into films and coatings; essential oils (limonene) incorporated for antioxidant/antimicrobial activity", "Direct use as packaging material", "Conversion to plastic", "Used as filler in synthetic plastics"],
+    "answer": "Pectin and cellulose from peel formulated into films and coatings; essential oils (limonene) incorporated for antioxidant/antimicrobial activity",
+    "explanation": "Pectin and cellulose from peel can be formulated into films and coatings; essential oils can be incorporated for antioxidant/antimicrobial activity."
+  },
+  {
+    "id": 70,
+    "section": "D - By-Product Utilisation",
+    "question": "Environmental significance of by-product utilisation in fruit/vegetable processing:",
+    "options": ["Reduces organic waste load (high BOD/COD), lowers disposal costs, converts waste to value-added products supporting circular economy", "Reduces greenhouse gases only", "Increases profit only", "Reduces water usage"],
+    "answer": "Reduces organic waste load (high BOD/COD), lowers disposal costs, converts waste to value-added products supporting circular economy",
+    "explanation": "By-product utilisation reduces organic waste load (high BOD/COD), lowers disposal costs, and converts waste to value-added products, supporting circular economy."
+  },
+  {
+    "id": 71,
+    "section": "D - By-Product Utilisation",
+    "question": "Match enzyme with its by-product source: (a) Bromelain (b) Papain (c) Pectinase (d) Lipase",
+    "options": ["(a)-Pineapple, (b)-Papaya, (c)-Aspergillus niger (fermentation), (d)-Candida rugosa (fermentation)", "(a)-Papaya, (b)-Pineapple, (c)-Candida rugosa, (d)-Aspergillus niger", "(a)-Aspergillus niger, (b)-Candida rugosa, (c)-Pineapple, (d)-Papaya", "(a)-Candida rugosa, (b)-Aspergillus niger, (c)-Papaya, (d)-Pineapple"],
+    "answer": "(a)-Pineapple, (b)-Papaya, (c)-Aspergillus niger (fermentation), (d)-Candida rugosa (fermentation)",
+    "explanation": "Bromelain from pineapple; papain from papaya; pectinase from Aspergillus niger; lipase from Candida rugosa."
+  },
+  {
+    "id": 72,
+    "section": "D - By-Product Utilisation",
+    "question": "Why is dietary fibre from fruit/vegetable by-products considered functional?",
+    "options": ["Contains soluble and insoluble fractions with water-holding, viscosity-modifying, and fermentable properties conferring health benefits (cholesterol lowering, glycaemic control, laxation)", "Provides energy", "Provides protein", "Provides vitamins only"],
+    "answer": "Contains soluble and insoluble fractions with water-holding, viscosity-modifying, and fermentable properties conferring health benefits (cholesterol lowering, glycaemic control, laxation)",
+    "explanation": "It contains soluble and insoluble fractions with water-holding, viscosity-modifying, and fermentable properties that confer health benefits such as cholesterol lowering, glycaemic control, and laxation."
+  },
+  {
+    "id": 73,
+    "section": "E - Frozen Products & IQF",
+    "question": "IQF stands for:",
+    "options": ["Individually Quick Frozen", "Instant Quality Freezing", "Integrated Quick Freezing", "Individual Quality Frozen"],
+    "answer": "Individually Quick Frozen",
+    "explanation": "IQF = Individually Quick Frozen."
+  },
+  {
+    "id": 74,
+    "section": "E - Frozen Products & IQF",
+    "question": "The primary advantage of IQF over block freezing is:",
+    "options": ["Lower energy cost", "Formation of small ice crystals and minimal cell damage", "Longer shelf-life", "Higher vitamin retention"],
+    "answer": "Formation of small ice crystals and minimal cell damage",
+    "explanation": "Rapid individual freezing yields small intracellular ice crystals, reducing tissue damage and drip loss."
+  },
+  {
+    "id": 75,
+    "section": "E - Frozen Products & IQF",
+    "question": "Assertion (A): IQF products are free-flowing and do not clump. Reason (R): Each piece is frozen individually before packaging, preventing ice bridge formation.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Individual freezing prevents inter-piece ice bridges, giving free-flowing product."
+  },
+  {
+    "id": 76,
+    "section": "E - Frozen Products & IQF",
+    "question": "The most common freezer type used for IQF of small fruits and vegetables is:",
+    "options": ["Plate freezer", "Fluidised-bed freezer", "Blast freezer", "Cryogenic tunnel"],
+    "answer": "Fluidised-bed freezer",
+    "explanation": "Fluidised-bed freezers individually suspend and freeze small pieces rapidly, yielding true IQF."
+  },
+  {
+    "id": 77,
+    "section": "E - Frozen Products & IQF",
+    "question": "What is drip loss in frozen fruits/vegetables, and how does IQF reduce it?",
+    "options": ["Exudate released upon thawing due to ice-crystal damage to cell membranes; IQF forms small crystals, minimising membrane rupture", "Water loss during freezing; IQF increases moisture", "Weight loss during storage; IQF prevents by glazing", "Nutrient loss; IQF adds nutrients back"],
+    "answer": "Exudate released upon thawing due to ice-crystal damage to cell membranes; IQF forms small crystals, minimising membrane rupture",
+    "explanation": "Drip loss is the exudate released upon thawing due to ice-crystal damage. IQF forms small crystals, minimising membrane rupture and therefore drip loss."
+  },
+  {
+    "id": 78,
+    "section": "E - Frozen Products & IQF",
+    "question": "Match freezing method with its characteristic: (a) Air-blast (b) Fluidised-bed (c) Plate (d) Immersion",
+    "options": ["(a)-High air velocity, (b)-Direct contact with refrigerant (air suspension), (c)-Contact freezing of flat packages, (d)-Cryogenic gas/liquid", "(a)-Direct contact with refrigerant, (b)-Cryogenic gas/liquid, (c)-High air velocity, (d)-Contact freezing of flat packages", "(a)-Contact freezing of flat packages, (b)-High air velocity, (c)-Cryogenic gas/liquid, (d)-Direct contact with refrigerant", "(a)-Cryogenic gas/liquid, (b)-Contact freezing of flat packages, (c)-Direct contact with refrigerant, (d)-High air velocity"],
+    "answer": "(a)-High air velocity, (b)-Direct contact with refrigerant (air suspension), (c)-Contact freezing of flat packages, (d)-Cryogenic gas/liquid",
+    "explanation": "Air-blast uses high air velocity; fluidised-bed suspends pieces in air; plate freezes flat packages by contact; immersion uses direct refrigerant contact."
+  },
+  {
+    "id": 79,
+    "section": "E - Frozen Products & IQF",
+    "question": "Assertion (A): Frozen vegetables are generally not thawed before cooking. Reason (R): Cooking from frozen minimises drip loss and nutrient leaching.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Direct cooking avoids thaw-drip and preserves water-soluble nutrients."
+  },
+  {
+    "id": 80,
+    "section": "E - Frozen Products & IQF",
+    "question": "The preferred thawing method for frozen fruits intended for fresh-like consumption is:",
+    "options": ["Room-temperature thawing", "Refrigerator thawing", "Hot-water thawing", "Microwave thawing at high power"],
+    "answer": "Refrigerator thawing",
+    "explanation": "Refrigerator thawing (0-4 °C) is slow and controlled, minimising microbial growth and quality loss."
+  },
+  {
+    "id": 81,
+    "section": "E - Frozen Products & IQF",
+    "question": "Why is blanching before freezing not commonly applied to fruits?",
+    "options": ["Blanching softens fruit tissue and can exacerbate drip loss; most fruits are frozen without blanching, relying on low temperature and sometimes ascorbic acid dips to control browning", "Blanching causes browning in fruits", "Fruits have natural preservatives", "Blanching reduces colour"],
+    "answer": "Blanching softens fruit tissue and can exacerbate drip loss; most fruits are frozen without blanching, relying on low temperature and sometimes ascorbic acid dips to control browning",
+    "explanation": "Blanching softens fruit tissue and can exacerbate drip loss; most fruits are frozen without blanching, relying on low temperature and sometimes ascorbic acid dips."
+  },
+  {
+    "id": 82,
+    "section": "E - Frozen Products & IQF",
+    "question": "Match frozen product with its typical packaging: (a) IQF peas (b) Frozen fruit pulp (c) Frozen whole strawberries (d) Frozen concentrate",
+    "options": ["(a)-Polyethylene bags, (b)-Aseptic bag-in-drum, (c)-Rigid cartons, (d)-Vacuum-packed pouches", "(a)-Rigid cartons, (b)-Vacuum-packed pouches, (c)-Polyethylene bags, (d)-Aseptic bag-in-drum", "(a)-Vacuum-packed pouches, (b)-Polyethylene bags, (c)-Aseptic bag-in-drum, (d)-Rigid cartons", "(a)-Aseptic bag-in-drum, (b)-Rigid cartons, (c)-Vacuum-packed pouches, (d)-Polyethylene bags"],
+    "answer": "(a)-Polyethylene bags, (b)-Aseptic bag-in-drum, (c)-Rigid cartons, (d)-Vacuum-packed pouches",
+    "explanation": "IQF peas in PE bags; frozen pulp in aseptic bag-in-drum; whole strawberries in rigid cartons; concentrate in vacuum-packed pouches."
+  },
+  {
+    "id": 83,
+    "section": "E - Frozen Products & IQF",
+    "question": "Assertion (A): Ice recrystallisation during frozen storage degrades texture. Reason (R): Fluctuating temperatures cause small ice crystals to melt and large crystals to grow, damaging cells.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Temperature fluctuations drive Ostwald ripening, enlarging crystals and damaging tissue."
+  },
+  {
+    "id": 84,
+    "section": "E - Frozen Products & IQF",
+    "question": "What is freezer burn and how is it prevented?",
+    "options": ["Surface dehydration caused by sublimation of ice in dry cold environment; prevented by vacuum packaging, air-tight barriers and glazing (ice coating)", "Burning sensation from cold; prevent by thawing", "Ice crystal formation on surface; prevent by warming", "Microbial growth on surface; prevent by irradiation"],
+    "answer": "Surface dehydration caused by sublimation of ice in dry cold environment; prevented by vacuum packaging, air-tight barriers and glazing (ice coating)",
+    "explanation": "Freezer burn is surface dehydration caused by sublimation of ice in a dry, cold environment. Prevented by vacuum packaging, air-tight barriers, and glazing."
+  },
+  {
+    "id": 85,
+    "section": "E - Frozen Products & IQF",
+    "question": "The recommended storage temperature for frozen fruits and vegetables is:",
+    "options": ["-5 °C", "-10 °C", "-18 °C or lower", "0 °C"],
+    "answer": "-18 °C or lower",
+    "explanation": "-18 °C is the international standard for frozen food storage."
+  },
+  {
+    "id": 86,
+    "section": "E - Frozen Products & IQF",
+    "question": "Assertion (A): Cryogenic freezing (liquid N2 or CO2) produces very high-quality IQF products. Reason (R): Extremely fast freezing rates yield very small ice crystals.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Cryogenic freezing is the fastest commercial method, producing the smallest crystals and best texture retention."
+  },
+  {
+    "id": 87,
+    "section": "E - Frozen Products & IQF",
+    "question": "What is tempering in the context of frozen fruit processing?",
+    "options": ["Controlled partial thawing (e.g., to -3 to -5 °C) to make frozen blocks or IQF products easier to slice, dice, or process without fully thawing", "Heating to room temperature", "Cooling to -40 °C", "Adding chemicals to prevent freezing"],
+    "answer": "Controlled partial thawing (e.g., to -3 to -5 °C) to make frozen blocks or IQF products easier to slice, dice, or process without fully thawing",
+    "explanation": "Tempering is controlled partial thawing (e.g., to -3 to -5 °C) to make frozen blocks or IQF products easier to slice, dice, or process without fully thawing."
+  },
+  {
+    "id": 88,
+    "section": "E - Frozen Products & IQF",
+    "question": "Match frozen storage defect with its cause: (a) Ice glazing (b) Clumping (c) Colour fading (d) Off-flavour",
+    "options": ["(a)-Surface dehydration, (b)-Partial thaw and refreeze, (c)-Light exposure/oxidation, (d)-Lipid oxidation", "(a)-Partial thaw and refreeze, (b)-Light exposure, (c)-Lipid oxidation, (d)-Surface dehydration", "(a)-Light exposure, (b)-Lipid oxidation, (c)-Surface dehydration, (d)-Partial thaw and refreeze", "(a)-Lipid oxidation, (b)-Surface dehydration, (c)-Partial thaw and refreeze, (d)-Light exposure"],
+    "answer": "(a)-Surface dehydration, (b)-Partial thaw and refreeze, (c)-Light exposure/oxidation, (d)-Lipid oxidation",
+    "explanation": "Ice glazing from surface dehydration; clumping from partial thaw/refreeze; colour fading from light exposure; off-flavour from lipid oxidation."
+  },
+  {
+    "id": 89,
+    "section": "E - Frozen Products & IQF",
+    "question": "Assertion (A): Modified atmosphere packaging (MAP) can extend the shelf-life of frozen fruits. Reason (R): MAP reduces oxygen, slowing oxidative rancidity and colour loss.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Lower O2 in the package headspace retards oxidation-driven quality loss."
+  },
+  {
+    "id": 90,
+    "section": "E - Frozen Products & IQF",
+    "question": "Why is IQF preferred for berries over block freezing?",
+    "options": ["Prevents berries from clumping into a solid block, preserves shape and texture, and allows portion control and free-flowing handling", "Reduces cost", "Extends shelf life beyond -18 °C standard", "Reduces microbial load"],
+    "answer": "Prevents berries from clumping into a solid block, preserves shape and texture, and allows portion control and free-flowing handling",
+    "explanation": "IQF prevents berries from clumping into a solid block, preserves shape and texture, and allows portion control and free-flowing handling."
+  },
+  {
+    "id": 91,
+    "section": "E - Frozen Products & IQF",
+    "question": "Match thawing method with its primary risk: (a) Room-temperature thawing (b) Hot-water thawing (c) Microwave thawing (d) Refrigerator thawing",
+    "options": ["(a)-Microbial proliferation, (b)-Nutrient leaching and texture loss, (c)-Uneven heating, edge cooking, (d)-Slow, requires planning", "(a)-Uneven heating, (b)-Slow, (c)-Microbial proliferation, (d)-Nutrient leaching", "(a)-Nutrient leaching, (b)-Microbial proliferation, (c)-Slow, (d)-Uneven heating", "(a)-Slow, (b)-Uneven heating, (c)-Nutrient leaching, (d)-Microbial proliferation"],
+    "answer": "(a)-Microbial proliferation, (b)-Nutrient leaching and texture loss, (c)-Uneven heating, edge cooking, (d)-Slow, requires planning",
+    "explanation": "Room-temp thawing risks microbial growth; hot-water causes nutrient leaching; microwave causes uneven heating; refrigerator thawing is slow."
+  },
+  {
+    "id": 92,
+    "section": "E - Frozen Products & IQF",
+    "question": "Role of glazing in frozen fruit products:",
+    "options": ["Applies thin ice layer to frozen surface acting as moisture barrier, preventing dehydration (freezer burn) and oxidation during storage", "Adds sweetness", "Prevents freezing", "Sterilises surface"],
+    "answer": "Applies thin ice layer to frozen surface acting as moisture barrier, preventing dehydration (freezer burn) and oxidation during storage",
+    "explanation": "Glazing applies a thin ice layer to the frozen surface, acting as a moisture barrier that prevents dehydration and oxidation during storage."
+  },
+  {
+    "id": 93,
+    "section": "E - Frozen Products & IQF",
+    "question": "Assertion (A): Frozen fruits generally have a longer shelf-life than frozen vegetables at the same temperature. Reason (R): Fruits have lower pH, which inhibits some enzymatic and microbial deterioration even at frozen temperatures.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R does not explain A",
+    "explanation": "Fruits have lower pH and often longer shelf-life, but the primary reason is not pH alone; enzyme activity (e.g., PPO) and structural factors also differ. R does not fully explain A."
+  },
+  {
+    "id": 94,
+    "section": "E - Frozen Products & IQF",
+    "question": "Two packaging materials commonly used for IQF products and one property of each:",
+    "options": ["Polyethylene (PE) - flexible, moisture-proof, economical; Laminated films (PET/Al/PE) - excellent oxygen and moisture barrier for long-term frozen storage", "Glass and metal cans", "Paper and cloth", "Wooden boxes and jute bags"],
+    "answer": "Polyethylene (PE) - flexible, moisture-proof, economical; Laminated films (PET/Al/PE) - excellent oxygen and moisture barrier for long-term frozen storage",
+    "explanation": "PE is flexible, moisture-proof and economical; laminated films (PET/Al/PE) give excellent oxygen and moisture barrier for long-term frozen storage."
+  },
+  {
+    "id": 95,
+    "section": "E - Frozen Products & IQF",
+    "question": "Match frozen product with its typical thawing practice: (a) Frozen peas (b) Frozen mango cubes (c) Frozen spinach (d) Frozen fruit pulp",
+    "options": ["(a)-Cook from frozen, (b)-Refrigerator thaw for dessert use, (c)-Thaw and squeeze before cooking, (d)-Temper partially for portioning", "(a)-Refrigerator thaw, (b)-Thaw and squeeze, (c)-Temper partially, (d)-Cook from frozen", "(a)-Thaw and squeeze, (b)-Temper partially, (c)-Cook from frozen, (d)-Refrigerator thaw", "(a)-Temper partially, (b)-Cook from frozen, (c)-Refrigerator thaw, (d)-Thaw and squeeze"],
+    "answer": "(a)-Cook from frozen, (b)-Refrigerator thaw for dessert use, (c)-Thaw and squeeze before cooking, (d)-Temper partially for portioning",
+    "explanation": "Peas cooked from frozen; mango cubes refrigerator-thawed; spinach thawed and squeezed; fruit pulp tempered for portioning."
+  },
+  {
+    "id": 96,
+    "section": "E - Frozen Products & IQF",
+    "question": "What is Ostwald ripening in frozen systems?",
+    "options": ["Growth of large ice crystals at the expense of smaller ones due to differences in surface energy, exacerbated by temperature fluctuations, leading to textural damage", "Formation of ice crystals from water", "Melting of ice crystals uniformly", "Sublimation of ice"],
+    "answer": "Growth of large ice crystals at the expense of smaller ones due to differences in surface energy, exacerbated by temperature fluctuations, leading to textural damage",
+    "explanation": "Ostwald ripening is the growth of large ice crystals at the expense of smaller ones due to differences in surface energy, exacerbated by temperature fluctuations, leading to textural damage."
+  },
+  {
+    "id": 97,
+    "section": "E - Frozen Products & IQF",
+    "question": "Assertion (A): Dehydrofreezing (partial dehydration before freezing) can improve the quality of frozen fruits. Reason (R): Removing water reduces the amount of ice formed and limits cell rupture.",
+    "options": ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"],
+    "answer": "Both true, R explains A",
+    "explanation": "Lower water content means less ice crystal formation and less structural damage."
+  },
+  {
+    "id": 98,
+    "section": "E - Frozen Products & IQF",
+    "question": "Why is temperature monitoring throughout the frozen cold chain critical for IQF product quality?",
+    "options": ["Any temperature abuse above -18 °C causes ice recrystallisation, partial thawing, and microbial/enzymatic activity, leading to texture loss, drip, and potential safety risks", "Temperature monitoring is only for legal compliance", "Temperature affects only colour", "Temperature affects only vitamin content"],
+    "answer": "Any temperature abuse above -18 °C causes ice recrystallisation, partial thawing, and microbial/enzymatic activity, leading to texture loss, drip, and potential safety risks",
+    "explanation": "Any temperature abuse above -18 °C causes ice recrystallisation, partial thawing, and microbial/enzymatic activity, leading to texture loss, drip, and potential safety risks."
+  },
+  {
+    "id": 99,
+    "section": "E - Frozen Products & IQF",
+    "question": "Match IQF equipment with its principle: (a) Fluidised-bed freezer (b) Cryogenic tunnel (c) Plate freezer (d) Impingement freezer",
+    "options": ["(a)-Air suspension of individual pieces, (b)-Liquid nitrogen spray, (c)-Contact with refrigerated plates, (d)-High-velocity air jets", "(a)-Liquid nitrogen spray, (b)-Contact with refrigerated plates, (c)-High-velocity air jets, (d)-Air suspension", "(a)-Contact with refrigerated plates, (b)-High-velocity air jets, (c)-Air suspension, (d)-Liquid nitrogen spray", "(a)-High-velocity air jets, (b)-Air suspension, (c)-Liquid nitrogen spray, (d)-Contact with refrigerated plates"],
+    "answer": "(a)-Air suspension of individual pieces, (b)-Liquid nitrogen spray, (c)-Contact with refrigerated plates, (d)-High-velocity air jets",
+    "explanation": "Fluidised-bed uses air suspension; cryogenic tunnel uses liquid nitrogen spray; plate freezer uses contact with refrigerated plates; impingement uses high-velocity air jets."
+  },
+  {
+    "id": 100,
+    "section": "E - Frozen Products & IQF",
+    "question": "Key steps in a commercial IQF vegetable line from receipt to frozen storage:",
+    "options": ["Receiving → washing → sorting/grading → blanching → cooling → dewatering → IQF freezing (fluidised bed) → glazing (optional) → packaging → metal detection/weight control → -18 °C storage", "Washing → freezing → packaging → storage", "Receiving → boiling → canning → storage", "Harvesting → drying → packaging → storage"],
+    "answer": "Receiving → washing → sorting/grading → blanching → cooling → dewatering → IQF freezing (fluidised bed) → glazing (optional) → packaging → metal detection/weight control → -18 °C storage",
+    "explanation": "Full commercial line: receiving → washing → sorting/grading → blanching → cooling → dewatering → IQF freezing → glazing → packaging → metal detection/weight control → -18 °C storage."
+  }
+]
