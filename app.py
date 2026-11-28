@@ -165,4 +165,24 @@ else:
     col4.metric("⚪ Unattempted", unattempted)
 
     st.markdown(f"### Percentage: **{percentage:.1f}%**")
-    st.info("Your response has been recorded. You can now close this window.")
+    st.info("Your response has been recorded. Please review your answers and explanations below.")
+    st.markdown("---")
+
+    # --- DETAILED REVIEW (Correct Answers & Explanations) ---
+    st.subheader("📋 Detailed Review (with explanations)")
+    for q in questions:
+        user_ans = st.session_state.answers.get(q["id"])
+        
+        # Color coding based on correct/wrong/unattempted
+        if user_ans is None:
+            icon = "⚪"
+        elif user_ans == q["answer"]:
+            icon = "✅"
+        else:
+            icon = "❌"
+
+        with st.expander(f"{icon} Q{q['id']}. {q['question'][:80]}..."):
+            st.markdown(f"**Question:** {q['question']}")
+            st.markdown(f"**Your Answer:** `{user_ans if user_ans else 'Not Attempted'}`")
+            st.markdown(f"**Correct Answer:** ✅ `{q['answer']}`")
+            st.markdown(f"**Explanation:** {q['explanation']}")
