@@ -8,7 +8,6 @@ import streamlit.components.v1 as components
 st.set_page_config(page_title="Quiz by Er. Divyang Prajapati", page_icon="🧪", layout="centered")
 
 # --- 100% WORKING ANTI-CHEATING (TAB SWITCH) ---
-# Yeh script direct browser ke submit button ko dhoondh kar click karegi
 components.html(
     """
     <script>
@@ -135,7 +134,7 @@ else:
 
     percentage = (correct_count/len(questions))*100
 
-    # SAVE TO CSV (Only if not already saved in this session)
+    # SAVE TO CSV
     if not st.session_state.get("saved_to_csv", False):
         result_data = {
             "Name": [st.session_state.student_name],
@@ -155,6 +154,7 @@ else:
             
         st.session_state.saved_to_csv = True
 
+    # FINAL SCORE DISPLAY
     st.success(f"🎉 Quiz Submitted Successfully, {st.session_state.student_name}!")
     st.markdown("---")
 
@@ -165,13 +165,4 @@ else:
     col4.metric("⚪ Unattempted", unattempted)
 
     st.markdown(f"### Percentage: **{percentage:.1f}%**")
-    st.markdown("---")
-
-    st.subheader("📋 Detailed Review (with explanations)")
-    for q in questions:
-        user_ans = st.session_state.answers.get(q["id"])
-        with st.expander(f"Q{q['id']}. {q['question'][:80]}..."):
-            st.markdown(f"**Question:** {q['question']}")
-            st.markdown(f"**Your Answer:** `{user_ans if user_ans else 'Not Attempted'}`")
-            st.markdown(f"**Correct Answer:** ✅ `{q['answer']}`")
-            st.markdown(f"**Explanation:** {q['explanation']}")
+    st.info("Your response has been recorded. You can now close this window.")
