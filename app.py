@@ -5,21 +5,23 @@ import pandas as pd
 import os
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="Food Tech Quiz", page_icon="🧪", layout="centered")
+st.set_page_config(page_title="Quiz by Er. Divyang Prajapati", page_icon="🧪", layout="centered")
 
-# --- ANTI-CHEATING JAVASCRIPT (Tab Switch Auto-Submit) ---
-# Yeh script check karegi agar student tab change karta hai, toh form submit ho jayega
+# --- 100% WORKING ANTI-CHEATING (TAB SWITCH) ---
+# Yeh script direct browser ke submit button ko dhoondh kar click karegi
 components.html(
     """
     <script>
     var doc = window.parent.document;
     doc.addEventListener("visibilitychange", function() {
         if (doc.hidden) {
-            // Student ne tab change kiya
-            var submitBtns = doc.querySelectorAll('button[kind="primaryFormSubmit"]');
-            if (submitBtns.length > 0) {
-                submitBtns[0].click();
-                alert("Warning: You switched tabs! Your quiz has been auto-submitted.");
+            // Tab change hote hi button dhoondo aur click karo
+            var buttons = doc.querySelectorAll('button');
+            for (var i = 0; i < buttons.length; i++) {
+                if (buttons[i].innerText.includes("Submit Quiz")) {
+                    buttons[i].click();
+                    break;
+                }
             }
         }
     });
@@ -69,6 +71,7 @@ with st.sidebar:
 
 # --- MAIN APP ---
 st.title("🧪 Food Technology Mastery Quiz")
+st.markdown("### By Er. Divyang Prajapati")
 st.markdown("**ASRB-NET / CSIR-NET / FSSAI TO-FSO Level**")
 st.markdown(f"**Total Questions:** {len(questions)} | **Time Limit:** 60 minutes")
 st.warning("⚠️ **ANTI-CHEATING ENABLED:** If you switch tabs or minimize the window, your quiz will be automatically submitted!")
